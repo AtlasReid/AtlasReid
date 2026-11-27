@@ -4,12 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f8f7f3">
-    <meta name="description" content="Kai Atlas Reid is an industrial designer and product design engineer working across design, engineering, prototyping and research.">
+    <meta name="description" content="Kai Atlas Reid is an industrial designer working across design, engineering, prototyping and research.">
     <title>Kai Atlas Reid - About</title>
     <link rel="canonical" href="https://atlasreid.com/">
     <link rel="icon" href="./favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./styles.css">
     <script src="./scroll.js" defer></script>
+    <script src="./experience.js" defer></script>
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -20,6 +21,7 @@
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
           <a href="#projects">Projects</a>
+          <a href="#design">Design</a>
         </nav>
       </header>
 
@@ -37,9 +39,22 @@
         </section>
 
         <section class="section-grid" id="experience" aria-labelledby="experience-title">
-          <div class="section-heading">
+          <div class="section-heading experience-heading">
             <p class="eyebrow">01 / Experience</p>
             <h2 id="experience-title">Designing.<br>Making.<br>Learning.</h2>
+            <div class="experience-preview" aria-hidden="true" hidden>
+              <div class="experience-preview-frame">
+                <div class="work-art work-art--vector">
+                  <svg class="work-vector work-vector--span" viewBox="0 0 320 600" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <use width="320" height="600"/>
+                  </svg>
+                  <svg class="work-vector work-vector--motif" viewBox="0 0 320 360" aria-hidden="true" focusable="false">
+                    <use width="320" height="360"/>
+                  </svg>
+                  <p class="work-art-caption"></p>
+                </div>
+              </div>
+            </div>
           </div>
           <div class="section-content">
             <ol class="timeline">
@@ -49,14 +64,58 @@
                   <h3>Industrial Designer</h3>
                   <p class="entry-context">IoCT Programme · UK National Innovation Centre for Ageing</p>
                   <p>I develop hardware prototypes with businesses and research partners, taking early ideas through iteration towards testing, demonstration and use.</p>
+                  <ul class="entry-work" role="list" aria-label="Selected work as an industrial designer">
+                    <li>
+                      <details name="experience-work" data-art="home">
+                        <summary><span>Celebrating IoCT</span></summary>
+                        <div class="work-content">
+                          <div class="work-art" data-art="home" aria-hidden="true"></div>
+                          <p>The Longevity Home virtual experience is planned as part of the Celebrating IoCT page.</p>
+                          <span class="work-status">Coming soon</span>
+                        </div>
+                      </details>
+                    </li>
+                  </ul>
                 </div>
               </li>
               <li class="timeline-entry">
                 <p class="entry-date"><time datetime="2023-08">Aug 2023</time> - <time datetime="2025-07">Jul 2025</time></p>
                 <div class="entry-body">
                   <h3>Digital Designer</h3>
-                  <p class="entry-context">AI Platform · UK National Innovation Centre for Ageing</p>
-                  <p>I designed hardware and smart tools for behavioural research and data collection, alongside the documentation, workshops and demonstrations needed to support their use.</p>
+                  <p class="entry-context">Digitalizing Human Experience · UK National Innovation Centre for Ageing</p>
+                  <p>I worked primarily on the design of NICA’s AI platform, exploring AI-assisted workshops and situational analysis.</p>
+                  <ul class="entry-work" role="list" aria-label="Selected work as a digital designer">
+                    <li>
+                      <details name="experience-work" data-art="voice">
+                        <summary><span>VOICE platform</span></summary>
+                        <div class="work-content">
+                          <div class="work-art" data-art="voice" aria-hidden="true"></div>
+                          <p>Design work for the public research platform.</p>
+                          <span class="work-status">Coming soon</span>
+                        </div>
+                      </details>
+                    </li>
+                    <li>
+                      <details name="experience-work" data-art="ai">
+                        <summary><span>NICA AI platform</span></summary>
+                        <div class="work-content">
+                          <div class="work-art" data-art="ai" aria-hidden="true"></div>
+                          <p>Design explorations for AI-assisted workshops and situational analysis.</p>
+                          <span class="work-status">Coming soon</span>
+                        </div>
+                      </details>
+                    </li>
+                    <li>
+                      <details name="experience-work" data-art="button">
+                        <summary><span>Behaviour Button</span></summary>
+                        <div class="work-content">
+                          <div class="work-art" data-art="button" aria-hidden="true"></div>
+                          <p>Product design for recording everyday behaviours.</p>
+                          <span class="work-status">Coming soon</span>
+                        </div>
+                      </details>
+                    </li>
+                  </ul>
                 </div>
               </li>
               <li class="timeline-entry">
@@ -65,6 +124,28 @@
                   <h3>Doctoral Researcher</h3>
                   <p class="entry-context">Northumbria University</p>
                   <p>My research combined computational design, structural optimisation and non-planar 3D printing for upper-limb prosthetic sockets, with a focus on making advanced manufacturing more accessible.</p>
+                  <ul class="entry-work" role="list" aria-label="Tools based on doctoral research">
+                    <li>
+                      <details name="experience-work" data-art="slicer">
+                        <summary><span>Non-planar slicer web tool</span></summary>
+                        <div class="work-content">
+                          <div class="work-art" data-art="slicer" aria-hidden="true"></div>
+                          <p>A proposed browser tool for exploring curved 3D printing toolpaths.</p>
+                          <span class="work-status">Coming soon</span>
+                        </div>
+                      </details>
+                    </li>
+                    <li>
+                      <details name="experience-work" data-art="infill">
+                        <summary><span>Smart infill tool</span></summary>
+                        <div class="work-content">
+                          <div class="work-art" data-art="infill" aria-hidden="true"></div>
+                          <p>A proposed tool for exploring how a printed part’s internal structure affects its mechanical properties.</p>
+                          <span class="work-status">Coming soon</span>
+                        </div>
+                      </details>
+                    </li>
+                  </ul>
                 </div>
               </li>
               <li class="timeline-entry">
@@ -79,35 +160,423 @@
           </div>
         </section>
 
-        <section class="section-grid" id="education" aria-labelledby="education-title">
-          <div class="section-heading">
-            <p class="eyebrow">02 / Education</p>
-            <h2 id="education-title">A foundation<br>to build on.</h2>
+        <svg class="work-vector-library" width="0" height="0" aria-hidden="true" focusable="false">
+          <defs>
+            <symbol id="work-vector-home-span" viewBox="0 0 320 600" preserveAspectRatio="none">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">
+                <path d="M-12 18 118-20 302 49v133l-142 66L-12 174Z" fill="#e9efe5"/>
+                <path d="m-12 55 172 69 142-75m-142 75v124M24 39l150 61m-113-74 147 61m-112-74 145 61M10 98l150 62 142-67M10 137l150 63 142-65" opacity=".54"/>
+                <path d="m23 129 61 25v34l-61-25Zm171 19 73-35v51l-73 34Z" fill="#f7faf3"/>
+                <path d="M-18 353 150 282l188 101v176l-127 75L-18 526Z" fill="#e5ece1"/>
+                <path d="M-14 410 150 344l183 91m-186-151 3 60v156m-164-23 164-66 183 91m-183-2 161 80" opacity=".65"/>
+                <path d="m36 426 68-28 42 21-69 31Zm144 66 63-31 43 21-64 32Zm-3-103 35-16 40 19-34 16Z" fill="#f7faf3"/>
+                <path d="M12 4v594m294-598v600" stroke-dasharray="3 6" opacity=".54"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-voice-span" viewBox="0 0 320 600" preserveAspectRatio="none">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M-22-18h146a21 21 0 0 1 21 21v76a21 21 0 0 1-21 21H59l-27 17v-17h-54Z" fill="#edf5f9"/>
+                <path d="M8 25h101M8 39h74M8 58h85m-85 14h50" opacity=".68"/>
+                <path d="M240 78h99v108h-34l-24 13v-13h-41a19 19 0 0 1-19-19V97a19 19 0 0 1 19-19Z" fill="#dbe9f1"/>
+                <path d="M244 106h75m-75 14h55m-55 27h70" opacity=".66"/>
+                <path d="M55 100v114c0 36 34 40 34 86v116c0 36-30 49-30 89v106M279 186v85c0 51-37 61-37 97v244" stroke-dasharray="3 6" opacity=".65"/>
+                <path d="M-12 388h116a18 18 0 0 1 18 18v55a18 18 0 0 1-18 18H55l-24 16v-16h-43Z" fill="#ecf4f7"/>
+                <path d="M10 420h83m-83 12h58m-58 19h61" opacity=".72"/>
+                <path d="M184 482h152v135H184a23 23 0 0 1-23-23v-89a23 23 0 0 1 23-23Z" fill="#dceaf2"/>
+                <path d="M185 528h18l8-11 10 22 14-33 10 29 13-18 9 11h47m-129 21h100m-100 14h68"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-ai-span" viewBox="0 0 320 600" preserveAspectRatio="none">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">
+                <path d="M76-20 182 26v91L76 163-30 117V26Z" fill="#efebf6"/>
+                <path d="m76-20 0 183m-106-137 212 91M-30 117l212-91" opacity=".55"/>
+                <path d="m186 58 68-39 68 39v79l-68 39-68-39Z" fill="#e5dded"/>
+                <path d="M254-8v158l-94 54v198l-93 54v157m-34-519v122l127 79 127 84v232" stroke-dasharray="3 6" opacity=".73"/>
+                <path d="m244 366 86 50v100l-86 50-86-50V416Z" fill="#e5dded"/>
+                <path d="M244 366v200m-86-150 172 100m-172 0 172-100" opacity=".57"/>
+                <path d="m66 430 82 47v96l-82 47-82-47v-96Z" fill="#efebf6"/>
+                <path d="m66 430 0 190m-82-143 164 96m-164 0 164-96" opacity=".56"/>
+                <path d="M29 94h8v8h-8Zm221 38h8v8h-8ZM62 462h8v8h-8Zm220 93h8v8h-8Z" fill="#f8f4fb"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-button-span" viewBox="0 0 320 600" preserveAspectRatio="none">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">
+                <path d="M-12 8c48-44 176-39 211 15 29 45-17 119-104 133C32 166-8 135-24 113Z" fill="#e8f1ea"/>
+                <path d="M181 36c16 42-36 83-93 89C34 132 7 115-6 95m166-50c7 24-28 51-73 57s-74-9-78-22" opacity=".67"/>
+                <path d="M117-10v194l42 39v132l86 63v193M51-10v188l-34 26v128l34 29v251m220-621v206l-23 21v134l23 20v238" opacity=".68"/>
+                <path d="M147 474c52-61 188-65 220-3v103c-32 60-168 57-220-4Z" fill="#dbe8de"/>
+                <path d="M147 474c52 61 188 65 220-3m-220 23c52 61 188 65 220-3m-220 23c52 61 188 65 220-3m-220 23c52 61 188 65 220-3m-220 23c52 61 188 65 220-3" opacity=".64"/>
+                <path d="M61 408c19 0 36 12 36 29s-17 29-36 29-36-12-36-29 17-29 36-29Zm0 11c13 0 24 8 24 18s-11 18-24 18-24-8-24-18 11-18 24-18Z" fill="#ecf5ee"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-slicer-span" viewBox="0 0 320 600" preserveAspectRatio="none">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M-10-22c66 89 127 25 180 45S255 104 330 44v94c-73 63-109-4-160-22S51 170-10 83Z" fill="#e7f1f0"/>
+                <path d="M-10 3c66 89 127 25 180 45s85 81 160 21M-10 30c66 89 127 25 180 45s85 81 160 21M-10 57c66 89 127 25 180 45s85 81 160 21"/>
+                <path d="M247-12v175l-39 46v104l-39 39v259M54-8v133l37 52v170l-39 41v221" stroke-dasharray="3 6" opacity=".55"/>
+                <path d="M-11 366c109-39 94 54 175 53 66-1 88-73 167-49v247c-79-24-101 48-167 49-81 1-66-92-175-53Z" fill="#dcebea"/>
+                <path d="M-11 395c109-39 94 54 175 53 66-1 88-73 167-49m-342 24c109-39 94 54 175 53 66-1 88-73 167-49m-342 24c109-39 94 54 175 53 66-1 88-73 167-49m-342 24c109-39 94 54 175 53 66-1 88-73 167-49m-342 24c109-39 94 54 175 53 66-1 88-73 167-49m-342 24c109-39 94 54 175 53 66-1 88-73 167-49m-342 24c109-39 94 54 175 53 66-1 88-73 167-49"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-infill-span" viewBox="0 0 320 600" preserveAspectRatio="none">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">
+                <path d="M-10-45 175-45l155 89v98l-143 79L-10 107Z" fill="#efe3da"/>
+                <path d="m-10-17 197 114 143-79M-10 13l197 114 143-79M-10 43l197 114 143-79M-10 73l197 114 143-79M39-39v175m44-149v175m44-149v175m44-149v175m67-149v130m43-155v132" opacity=".71"/>
+                <path d="M-12 448 133 365l197 111v153H122L-12 552Z" fill="#f1e6dc"/>
+                <path d="m-12 448 145 82 197-54m-197 54v102m-145-155 145 82 197-54m-342 0 145 82 197-54m-342 0 145 82 197-54M36 420v160m49-188v217m99-215v238m49-210v210m49-182v182" opacity=".67"/>
+                <path d="m28 221 24-13 24 13v28l-24 13-24-13Zm223 104 22-13 22 13v26l-22 13-22-13Z" fill="#fbf5ee"/>
+                <path d="M52 262v90l81 47m140-87v-88l-86-49" stroke-dasharray="3 6" opacity=".68"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-home" viewBox="0 0 320 360">
+              <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M31 223 160 149 289 223 160 298Z" fill="#f0f3eb"/>
+                <path d="M31 223V124L160 50v99Z" fill="#eef1e9"/>
+                <path d="M160 50l129 74v99l-129-74Z" fill="#e1e9dd"/>
+                <path d="M51 224l109 63 109-63m-183-21 109 63m-71-84 109 63m-73-86 109 63m-145 44 109-63m-145 42 109-63" fill="none" opacity=".27"/>
+                <path d="M56 133l71-41v51l-71 41Z" fill="#fafbf6"/>
+                <path d="m91 113 1 50m-36-4 71-41m55-33 75 43v55l-75-43Z" fill="none"/>
+                <path d="M193 103l53 31v31l-53-31Z" fill="#f7f9f3"/>
+                <path d="m77 213 51-30 37 21v21l-51 30-37-21Z" fill="#f5f7f2"/>
+                <path d="m77 213 37 21 51-30m-51 30v21m-28-35v-28l47-27 17 10v28" fill="none"/>
+                <path d="m180 228 34-19 25 14v9l-34 19-25-14Z" fill="#f3f6ee"/>
+                <path d="m180 228 25 14 34-19m-34 19v9m52-64v35m-11-42 11-16 11 29Z" fill="none"/>
+                <path d="M31 238l129 75 129-75M160 298v15" fill="none" opacity=".45"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-voice" viewBox="0 0 320 360">
+              <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M48 56h126m-126 9h61m158 225h-83m83 10h-47M52 266h42m149-192h24" opacity=".32" stroke-dasharray="3 6"/>
+                <path d="M46 97h166a24 24 0 0 1 24 24v60a24 24 0 0 1-24 24H84l-33 26v-26h-5a24 24 0 0 1-24-24v-60a24 24 0 0 1 24-24Z" fill="#f2f7fa"/>
+                <path d="M110 157h150a23 23 0 0 1 23 23v69a23 23 0 0 1-23 23h-11v24l-34-24H110a23 23 0 0 1-23-23v-69a23 23 0 0 1 23-23Z" fill="#ddebf2"/>
+                <path d="M48 125h89m-89 15h67m72 0h25m-97 93h82m-82 16h111" opacity=".58"/>
+                <path d="M117 206h13l10-15 14 30 14-43 14 35 13-24 11 17h47" stroke-width="2"/>
+                <circle cx="48" cy="173" r="3" fill="currentColor"/>
+                <circle cx="61" cy="173" r="3" fill="currentColor" fill-opacity=".57"/>
+                <circle cx="74" cy="173" r="3" fill="currentColor" fill-opacity=".3"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-ai" viewBox="0 0 320 360">
+              <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+                <circle cx="160" cy="180" r="116" opacity=".34" stroke-dasharray="3 7"/>
+                <circle cx="160" cy="180" r="88" opacity=".25"/>
+                <path d="M160 48v264M28 180h264M65 85l190 190M65 275 255 85" stroke-dasharray="3 5" opacity=".38"/>
+                <path d="M160 106 224 143v74l-64 37-64-37v-74Z" fill="#f3eef7"/>
+                <path d="m160 132 42 24v48l-42 24-42-24v-48Zm0 0v96m-42-72 84 48m0-48-84 48" opacity=".52"/>
+                <path d="M160 106v74l64 37m-128 0 64-37 64-37m-64 111v-74l-64-37"/>
+                <circle cx="160" cy="180" r="6" fill="#faf8fc"/>
+                <circle cx="160" cy="64" r="9" fill="#e7def2"/>
+                <circle cx="276" cy="180" r="9" fill="#e7def2"/>
+                <circle cx="160" cy="296" r="9" fill="#e7def2"/>
+                <circle cx="44" cy="180" r="9" fill="#e7def2"/>
+                <path d="M57 87h16m-8-8v16m182 170h16m-8-8v16M208 77h29m-29 8h18M83 271H54m29 8H65" opacity=".52"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-button" viewBox="0 0 320 360">
+              <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+                <circle cx="160" cy="166" r="119" stroke-dasharray="3 6" opacity=".44"/>
+                <path d="M160 42v28m0 195v27M35 166h28m194 0h28M63 69l22 22m150 150 22 22m0-194-22 22M85 241l-22 22" opacity=".48"/>
+                <ellipse cx="160" cy="249" rx="104" ry="34" fill="currentColor" stroke="none" opacity=".06"/>
+                <path d="M79 169a81 58 0 0 1 162 0v33a81 57 0 0 1-162 0Z" fill="#d0dfd3"/>
+                <ellipse cx="160" cy="169" rx="81" ry="58" fill="#f0f6f0"/>
+                <ellipse cx="160" cy="165" rx="59" ry="40" fill="#e0ebe2"/>
+                <ellipse cx="160" cy="161" rx="45" ry="30" fill="#f6faf5"/>
+                <path d="M160 149v13m-8-10a14 10 0 1 0 16 0" stroke-width="2"/>
+                <path d="M95 222c23 22 100 31 131-1" opacity=".46"/>
+                <path d="M123 306h74m-61 8h48" opacity=".32"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-slicer" viewBox="0 0 320 360">
+              <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M25 236c66-35 79 31 137 23 55-8 67-66 133-53v35c-60-13-79 47-133 55-59 8-74-56-137-24Z" fill="#deebec"/>
+                <path d="M25 236c65-37 80 30 137 23 54-7 74-69 133-53l-3-67c-60-14-79 47-133 54-57 7-72-60-137-23Z" fill="#edf6f4"/>
+                <path d="M23 181c65-37 80 30 137 23 54-7 73-68 133-54M24 192c65-37 80 30 137 23 54-7 73-68 133-54M24 203c65-37 80 30 137 23 54-7 73-68 133-54M25 214c65-37 80 30 137 23 54-7 73-68 133-54M25 225c65-37 80 30 137 23 54-7 73-68 133-54"/>
+                <path d="M25 249c66-35 79 31 137 23 55-8 67-66 133-53M25 260c66-35 79 31 137 23 55-8 67-66 133-53" opacity=".6"/>
+                <path d="M150 67h46v31l-8 12h-30l-8-12Z" fill="#e0eeed"/>
+                <path d="M162 110v15l11 15 11-15v-15m-11 37v35" stroke-dasharray="4 4"/>
+                <path d="M93 92h43m74 0h26m-45-34h-35" opacity=".5"/>
+                <circle cx="173" cy="189" r="4" fill="#f9fcfa"/>
+              </g>
+            </symbol>
+            <symbol id="work-vector-infill" viewBox="0 0 320 360">
+              <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M35 129 160 57l125 72v108l-125 72-125-72Z" fill="#f6eee7"/>
+                <path d="M35 129l125 72 125-72m-125 72v108" />
+                <path d="M35 129 160 57l125 72-125 72Z" fill="#fbf5ee"/>
+                <path d="M160 76l22 13v25l-22 13-22-13V89ZM116 101l22 13v25l-22 13-22-13v-25Zm88 0 22 13v25l-22 13-22-13v-25Zm-44 26 22 12v26l-22 12-22-12v-26Zm-88-1 22 13v24m154-37-22 13v24m-110-11v24m88-24v24" fill="#f0e4da"/>
+                <path d="m35 155 125 72 125-72m-250 27 125 72 125-72m-250 27 125 72 125-72M66 147v108m32-90v108m31-90v108m125-144v108m-32-90v108m-31-90v108" opacity=".55"/>
+                <path d="M35 129l31 44 32-8 31 44 31-8m0 0 31 8 31-44 32 8 31-44M66 201l32-36m0 55 31-37m0 55 31-37m94 0-32-36m0 55-31-37m0 55-31-37" opacity=".85"/>
+                <path d="m35 251 125 72 125-72M24 119l136-78 136 78" stroke-dasharray="3 5" opacity=".4"/>
+              </g>
+            </symbol>
+          </defs>
+        </svg>
+
+        <dialog class="work-dialog" id="work-dialog" aria-labelledby="work-dialog-title" aria-describedby="work-dialog-description">
+          <div class="work-dialog-layout">
+            <form class="work-dialog-controls" method="dialog">
+              <button type="submit" autofocus>Close</button>
+            </form>
+            <div class="work-art work-art--vector" aria-hidden="true">
+              <svg class="work-vector work-vector--span" viewBox="0 0 320 600" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                <use width="320" height="600"/>
+              </svg>
+              <svg class="work-vector work-vector--motif" viewBox="0 0 320 360" aria-hidden="true" focusable="false">
+                <use width="320" height="360"/>
+              </svg>
+              <div class="work-project-sketch" hidden></div>
+              <p class="work-art-caption"></p>
+            </div>
+            <div class="work-dialog-light" aria-hidden="true"></div>
+            <div class="work-dialog-copy">
+              <h2 id="work-dialog-title" class="work-etch"><span></span><span class="work-etch-edge" aria-hidden="true"></span></h2>
+              <p id="work-dialog-description" class="work-etch"><span></span><span class="work-etch-edge" aria-hidden="true"></span></p>
+              <div class="work-dialog-action">
+                <span class="work-status">Coming soon</span>
+                <a class="work-project-link" hidden>Open project</a>
+              </div>
+            </div>
           </div>
-          <ol class="education-list section-content">
-            <li class="education-entry">
-              <p class="entry-date"><time datetime="2019-09">Sep 2019</time> - <time datetime="2023-10">Oct 2023</time></p>
-              <div>
-                <h3>Industrial Design</h3>
-                <p class="entry-context">PhD · Northumbria University</p>
+        </dialog>
+
+        <section class="section-grid education-section" id="education" aria-labelledby="education-title">
+          <div>
+            <h2 class="eyebrow" id="education-title">02 / Education</h2>
+            <p class="education-institution">Northumbria University</p>
+          </div>
+          <div class="education-body">
+            <div class="education-map">
+              <div class="education-study" data-study="craft">
+                <div class="education-core">
+                  <p class="entry-date"><b>BA</b> <span><time datetime="2014">2014</time> - <time datetime="2018">2018</time></span></p>
+                  <h3 id="education-ba">Design for Industry</h3>
+                </div>
+                <div class="education-skill-group" data-domain="hardware">
+                  <h4>Hardware design</h4>
+                  <ul class="education-satellites" role="list" aria-label="Hardware design skills">
+                    <li>Functional prototyping</li>
+                    <li>Woodworking and model-making</li>
+                  </ul>
+                </div>
+                <div class="education-skill-group" data-domain="interaction">
+                  <h4><abbr title="User experience and user interface design">UX/UI</abbr></h4>
+                  <ul class="education-satellites" role="list" aria-label="UX and UI design skills">
+                    <li>Design thinking</li>
+                    <li>Design theory</li>
+                  </ul>
+                </div>
+                <div class="education-skill-group" data-domain="cad">
+                  <h4><abbr title="Computer-aided design">CAD</abbr></h4>
+                  <ul class="education-satellites" role="list" aria-label="Design software">
+                    <li>3D modelling</li>
+                    <li>Visualisation</li>
+                  </ul>
+                </div>
               </div>
-            </li>
-            <li class="education-entry">
-              <p class="entry-date"><time datetime="2018">2018</time> - <time datetime="2019">2019</time></p>
-              <div>
-                <h3>Multidisciplinary Innovation</h3>
-                <p class="entry-context">MA · Northumbria University</p>
-                <p class="entry-note">With distinction</p>
+              <div class="education-study" data-study="context">
+                <div class="education-core">
+                  <p class="entry-date"><b>MA</b> <span><time datetime="2018">2018</time> - <time datetime="2019">2019</time></span></p>
+                  <h3 id="education-ma">Multidisciplinary Innovation</h3>
+                  <p class="education-distinction">With distinction</p>
+                </div>
+                <div class="education-skill-group" data-domain="service">
+                  <h4>Service design</h4>
+                  <ul class="education-satellites" role="list" aria-label="Service design skills">
+                    <li>Business strategy</li>
+                    <li>Stakeholder impact</li>
+                  </ul>
+                </div>
+                <div class="education-skill-group" data-domain="methods">
+                  <h4>Design methods</h4>
+                  <ul class="education-satellites" role="list" aria-label="Design methods">
+                    <li>Design sprints</li>
+                    <li>Workshop facilitation</li>
+                  </ul>
+                </div>
               </div>
-            </li>
-            <li class="education-entry">
-              <p class="entry-date"><time datetime="2014">2014</time> - <time datetime="2018-06">Jun 2018</time></p>
-              <div>
-                <h3>Design for Industry</h3>
-                <p class="entry-context">BA · Northumbria University</p>
+              <div class="education-study" data-study="depth">
+                <div class="education-core">
+                  <p class="entry-date"><b>PhD</b> <span><time datetime="2019">2019</time> - <time datetime="2023">2023</time></span></p>
+                  <h3 id="education-phd">Industrial Design</h3>
+                </div>
+                <div class="education-skill-group" data-domain="computational">
+                  <h4>Computational design</h4>
+                  <ul class="education-satellites" role="list" aria-label="Computational design skills">
+                    <li>Parametric design</li>
+                    <li>Non-planar 3D printing</li>
+                  </ul>
+                </div>
+                <div class="education-skill-group" data-domain="research">
+                  <h4>Design research</h4>
+                  <ul class="education-satellites" role="list" aria-label="Doctoral design research methods">
+                    <li>Research through Design (RtD)</li>
+                    <li>Annotated portfolios</li>
+                  </ul>
+                </div>
+                <p class="education-return-note">Built on hardware design, CAD and service design.</p>
               </div>
-            </li>
-          </ol>
+              <ol class="education-years" role="list" aria-label="Timeline years">
+                <li class="education-boundary" data-study="craft" style="--year-row: 1"><strong><time datetime="2014">2014</time></strong></li>
+                <li><time datetime="2015">2015</time></li>
+                <li><time datetime="2016">2016</time></li>
+                <li><time datetime="2017">2017</time></li>
+                <li class="education-boundary" data-study="context" style="--year-row: 2"><strong><time datetime="2018">2018</time></strong></li>
+                <li class="education-boundary" data-study="depth" style="--year-row: 3"><strong><time datetime="2019">2019</time></strong></li>
+                <li><time datetime="2020">2020</time></li>
+                <li><time datetime="2021">2021</time></li>
+                <li><time datetime="2022">2022</time></li>
+                <li class="education-boundary" style="--year-row: 4"><strong><time datetime="2023">2023</time></strong></li>
+              </ol>
+              <svg class="education-chart" viewBox="0 0 1000 172" preserveAspectRatio="none" role="img" aria-labelledby="education-connections">
+                <title id="education-connections">Design for Industry connects to hardware, UX and UI, and CAD. Multidisciplinary Innovation connects to service design and design methods. The PhD connects to computational design and design research and revisits hardware, CAD, and service design.</title>
+                <g data-study="craft">
+                  <path class="education-range" d="M50 4 H445"/>
+                  <path class="education-route" data-domains="hardware" d="M82 21 C82 84 80 109 80 168"/>
+                  <path class="education-route" data-domains="interaction" d="M176 21 C176 90 210 88 210 168"/>
+                  <path class="education-route" data-domains="cad" d="M234 21 C234 109 310 89 310 168"/>
+                  <path class="education-node" d="M82 21 h.01 M176 21 h.01 M234 21 h.01 M80 168 h.01 M210 168 h.01 M310 168 h.01"/>
+                </g>
+                <g data-study="context">
+                  <path class="education-range" d="M455 4 H545"/>
+                  <path class="education-route" data-domains="service" d="M478 21 C478 99 430 105 430 168"/>
+                  <path class="education-route" data-domains="methods" d="M526 21 C526 95 570 91 570 168"/>
+                  <path class="education-node" d="M478 21 h.01 M526 21 h.01 M430 168 h.01 M570 168 h.01"/>
+                </g>
+                <g data-study="depth">
+                  <path class="education-range" d="M555 4 H950"/>
+                  <path class="education-route education-return" data-domains="hardware computational" d="M714 21 C714 100 80 30 80 168"/>
+                  <path class="education-route education-return" data-domains="cad computational" d="M756 21 C756 135 310 55 310 168"/>
+                  <path class="education-route education-return" data-domains="service computational" d="M800 21 C800 147 430 77 430 168"/>
+                  <path class="education-route" data-domains="computational" d="M878 21 C878 94 730 112 730 168"/>
+                  <path class="education-route" data-domains="research" d="M924 21 C924 94 910 112 910 168"/>
+                  <path class="education-node" d="M714 21 h.01 M756 21 h.01 M800 21 h.01 M878 21 h.01 M924 21 h.01 M730 168 h.01 M910 168 h.01"/>
+                </g>
+              </svg>
+            </div>
+            <div class="education-toolbox" hidden>
+              <div class="education-toolbox-header">
+                <p class="education-toolbox-title" id="education-tools-title">Skills &amp; tools</p>
+                <button class="education-toolbox-clear" type="button" hidden>Clear</button>
+              </div>
+              <ul class="education-tools" id="education-tools" role="list" aria-labelledby="education-tools-title">
+                <li class="education-tool" data-domains="hardware">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12c0 3.2-2.8 4.7-5.1 2.3L10 10C7.7 7.6 5 9.1 5 12s2.7 4.4 5 2l4-4.3c2.3-2.4 5-1 5 2.3Z"/><path d="M6.5 12h2.6m5.7 0h2.8m-1.4-1.4v2.8"/></svg></span>
+                  <span>Arduino</span>
+                </li>
+                <li class="education-tool" data-domains="hardware">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M7 5v3m3-3v2m4-2v2m3-2v3m-9 11v-2m8 2v-2m4-8h-3m3 6h-3"/></svg></span>
+                  <span>Raspberry Pi</span>
+                </li>
+                <li class="education-tool" data-domains="hardware">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12c2.5-4.1 5.5-6 9-6s6.5 1.9 9 6c-2.5 4.1-5.5 6-9 6s-6.5-1.9-9-6Z"/><circle cx="12" cy="12" r="2.6"/><path d="M3 7V4h3m12 0h3v3m0 10v3h-3M6 20H3v-3"/></svg></span>
+                  <span>Computer vision</span>
+                </li>
+                <li class="education-tool" data-domains="hardware">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 16 16 5l4 4-11 11H5v-4Zm3-3 3 3m1-7 3 3m1-7 2 2"/></svg></span>
+                  <span>Woodworking</span>
+                </li>
+                <li class="education-tool" data-domains="hardware">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 9 8-5 8 5v7l-8 5-8-5V9Zm0 0 8 5 8-5m-8 5v7m-4-9.5 8-5"/></svg></span>
+                  <span>Model-making</span>
+                </li>
+                <li class="education-tool" data-domains="hardware">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 3h6v6l-3 3-3-3V3Zm3 9v5m-7 3h14M7 17l2 1m8-1-2 1"/></svg></span>
+                  <span>Laser cutting</span>
+                </li>
+                <li class="education-tool" data-domains="hardware">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3h8v6l-4 2-4-2V3Zm4 8v3m-5 3h10m-12 3h14m-10-5h6"/></svg></span>
+                  <span>3D printing</span>
+                </li>
+                <li class="education-tool" data-domains="interaction">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="9" r="3"/><path d="M4 18c0-3 2.5-5 6-5m5 1.5 4 4"/><circle cx="15" cy="14" r="3.5"/></svg></span>
+                  <span>User research</span>
+                </li>
+                <li class="education-tool" data-domains="interaction">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 9h16m-9 2 5 3-2.5.5-1 2.5L11 11Z"/></svg></span>
+                  <span>Interaction design</span>
+                </li>
+                <li class="education-tool" data-domains="interaction">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="m8 10 2 2 5-5m-7 9h8"/></svg></span>
+                  <span>Usability testing</span>
+                </li>
+                <li class="education-tool" data-domains="interaction">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3H9a3 3 0 0 0 0 6h3m0-6h3a3 3 0 0 1 0 6h-3m0-6v15a3 3 0 1 1-3-3h3m0-6H9a3 3 0 0 0 0 6"/><circle cx="15" cy="12" r="3"/></svg></span>
+                  <span>Figma</span>
+                </li>
+                <li class="education-tool" data-domains="cad">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 16 4-5 4-1 1-5 3 3 5 2 1 4-4 4H7l-4-2Zm13-4h.01"/></svg></span>
+                  <span>Rhino 3D</span>
+                </li>
+                <li class="education-tool" data-domains="cad">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 7 7-4 7 4v9l-7 5-7-5V7Zm0 0 7 4 7-4m-7 4v10m3-8 2-1.2v3l-2 1.2v-3Z"/></svg></span>
+                  <span>SOLIDWORKS</span>
+                </li>
+                <li class="education-tool" data-domains="cad">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M8 6h8M7 8l4 8m6-8-4 8"/></svg></span>
+                  <span>Grasshopper</span>
+                </li>
+                <li class="education-tool" data-domains="cad">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M9 4l6 5m5 1-6 5m-2 5-3-7M4 10l8 1m3-6-1 10"/></svg></span>
+                  <span>KeyShot</span>
+                </li>
+                <li class="education-tool" data-domains="cad">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 17c5-7 11 2 16-5V6c-5 7-11-2-16 5v6Zm0-3c5-7 11 2 16-5M9 8v6.5m6-5.5v6"/></svg></span>
+                  <span>Surface modelling</span>
+                </li>
+                <li class="education-tool" data-domains="service">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="9" width="5" height="6" rx="1"/><rect x="16" y="4" width="5" height="5" rx="1"/><rect x="16" y="15" width="5" height="5" rx="1"/><path d="M8 12h4m0 0V6.5h4m-4 5.5v5.5h4"/></svg></span>
+                  <span>Service design</span>
+                </li>
+                <li class="education-tool" data-domains="service">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19h16M6 16v-4m5 4V9m5 7V6m-9 2 10-5m-3 0h3v3"/></svg></span>
+                  <span>Business strategy</span>
+                </li>
+                <li class="education-tool" data-domains="service">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="2.5"/><path d="M7.5 15c0-2.4 2-4 4.5-4s4.5 1.6 4.5 4m-12-6a2 2 0 1 0 0 4m15-4a2 2 0 1 1 0 4M3 18h18"/></svg></span>
+                  <span>Stakeholder impact</span>
+                </li>
+                <li class="education-tool" data-domains="cad computational">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 7h14M5 12h14M5 17h14"/><circle cx="9" cy="7" r="2" fill="var(--tool-surface)"/><circle cx="15" cy="12" r="2" fill="var(--tool-surface)"/><circle cx="11" cy="17" r="2" fill="var(--tool-surface)"/></svg></span>
+                  <span>Parametric design</span>
+                </li>
+                <li class="education-tool" data-domains="computational">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10c5-7 11 2 16-5M4 14c5-7 11 2 16-5M4 18c5-7 11 2 16-5m-16 9c5-7 11 2 16-5"/></svg></span>
+                  <span>Non-planar printing</span>
+                </li>
+                <li class="education-tool" data-domains="methods">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="13" r="7"/><path d="M12 13l2-3m-4-7h4m-2 0v3m6 2 2-2"/></svg></span>
+                  <span>Design sprints</span>
+                </li>
+                <li class="education-tool" data-domains="methods">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M12 15v5m-5 0h10M7 8h3m4 0h3m-7 4h4"/></svg></span>
+                  <span>Workshop facilitation</span>
+                </li>
+                <li class="education-tool" data-domains="methods">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m2 12 5-5 5 5-5 5-5-5Zm10 0 5-5 5 5-5 5-5-5Z"/></svg></span>
+                  <span>Double Diamond</span>
+                </li>
+                <li class="education-tool" data-domains="methods">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 11a8 8 0 0 0-14-4l-2 2m0-4v4h4m-4 4a8 8 0 0 0 14 4l2-2m0 4v-4h-4"/><path d="m9 12 2 2 4-4"/></svg></span>
+                  <span>Lean design</span>
+                </li>
+                <li class="education-tool" data-domains="research">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 7a7 7 0 0 1 12 1m0-4v4h-4M18 17a7 7 0 0 1-12-1m0 4v-4h4m2-7 3 1.7v3.6L12 16l-3-1.7v-3.6Zm0 3.5 3-1.8m-3 1.8-3-1.8m3 1.8V16"/></svg></span>
+                  <span>Research through Design (RtD)</span>
+                </li>
+                <li class="education-tool" data-domains="research">
+                  <span class="education-tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8v11h13M7 5v11h4m0-11h8a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-4l-3 2v-2h-1a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M13 9h4m-4 3h4"/></svg></span>
+                  <span>Annotated portfolios</span>
+                </li>
+              </ul>
+              <p class="education-training" id="education-training" hidden>Certified training in SOLIDWORKS modelling and surface modelling.</p>
+              <p class="education-tools-status" role="status"></p>
+            </div>
+            <template id="education-domain-detail-template">
+              <ul class="education-detail-skills" role="list" aria-label="Skills" hidden></ul>
+              <ul class="education-tools" role="list" aria-label="Skills and tools"></ul>
+              <p class="education-detail-note" hidden></p>
+            </template>
+          </div>
         </section>
 
         <section class="section-grid projects-section" id="projects" aria-labelledby="projects-title">
@@ -115,34 +584,517 @@
             <p class="eyebrow">03 / Personal projects</p>
             <h2 id="projects-title">A little<br>more personal.</h2>
           </div>
-          <div class="project-list section-content">
-            <a class="project-link" href="https://collection.atlasreid.com/">
-              <div>
-                <p class="project-kind">Music</p>
-                <h3>The Collection</h3>
-                <p>A place for my music collection.</p>
-              </div>
-              <span class="project-arrow" aria-hidden="true">↗</span>
-            </a>
-            <a class="project-link" href="https://shelf.atlasreid.com/">
-              <div>
-                <p class="project-kind">Cards</p>
-                <h3>The Shelf</h3>
-                <p>A collection of cards, kept in a space to explore.</p>
-              </div>
-              <span class="project-arrow" aria-hidden="true">↗</span>
-            </a>
+          <ul class="project-launcher section-content" role="list">
+            <li>
+              <a class="project-app" href="https://collection.atlasreid.com/" data-sketch="collection" data-description="Browse the albums and cover art in my personal CD collection.">
+                <span class="project-icon project-icon--music" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" focusable="false">
+                    <circle cx="16" cy="16" r="11"/>
+                    <circle cx="16" cy="16" r="2.5"/>
+                    <path d="M16 9a7 7 0 0 0-7 7m7 7a7 7 0 0 0 7-7"/>
+                  </svg>
+                </span>
+                <span class="project-name">The Collection</span>
+                <span class="project-kind">Music</span>
+              </a>
+            </li>
+            <li>
+              <a class="project-app" href="https://shelf.atlasreid.com/" data-sketch="shelf" data-description="Explore my card collection on an interactive 3D shelf. Select a card to inspect it up close.">
+                <span class="project-icon project-icon--cards" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <path d="m10 24-3-.8a2 2 0 0 1-1.4-2.5L9.8 6.5a2 2 0 0 1 2.5-1.4l6.5 1.9"/>
+                    <rect x="12" y="8" width="13" height="19" rx="2"/>
+                    <path d="m18.5 13.5 2.8 4-2.8 4-2.8-4z"/>
+                  </svg>
+                </span>
+                <span class="project-name">The Shelf</span>
+                <span class="project-kind">Cards</span>
+              </a>
+            </li>
+            <li>
+              <a class="project-app" href="https://compare.atlasreid.com/" data-sketch="compare" data-description="Check whether two files match or compare their SHA-256 hashes directly in your browser.">
+                <span class="project-icon project-icon--compare" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <rect x="4.5" y="7.5" width="10" height="17" rx="2"/>
+                    <rect x="17.5" y="7.5" width="10" height="17" rx="2"/>
+                    <path d="M8 14h3m-3 4h3m10-4h3m-3 4h3"/>
+                  </svg>
+                </span>
+                <span class="project-name">Compare</span>
+                <span class="project-kind">Files &amp; hashes</span>
+              </a>
+            </li>
+            <li>
+              <a class="project-app" href="https://muster.atlasreid.com/" data-sketch="muster" data-description="Practise ranks, map reading and the NATO spelling alphabet in a collection of short study games.">
+                <span class="project-icon project-icon--games" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <path d="M11 10h10a5 5 0 0 1 4.9 4l1.5 6.8a2.7 2.7 0 0 1-4.4 2.6l-3.4-3.1h-7.2L9 23.4a2.7 2.7 0 0 1-4.4-2.6L6.1 14A5 5 0 0 1 11 10z"/>
+                    <path d="M9 15.5h5m-2.5-2.5v5"/>
+                    <circle cx="22" cy="15.5" r="1.1"/>
+                  </svg>
+                </span>
+                <span class="project-name">Muster</span>
+                <span class="project-kind">Practice games</span>
+              </a>
+            </li>
+            <li>
+              <a class="project-app" href="https://vlog.atlasreid.com/" data-sketch="vlog" data-description="Record video in your browser with a timestamped overlay, an outline and a private teleprompter.">
+                <span class="project-icon project-icon--video" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <rect x="4.5" y="8.5" width="16" height="15" rx="3"/>
+                    <path d="m20.5 14 5.5-3.2a1 1 0 0 1 1.5.9v8.6a1 1 0 0 1-1.5.9L20.5 18"/>
+                    <circle cx="12.5" cy="16" r="2.5"/>
+                  </svg>
+                </span>
+                <span class="project-name">Video Log</span>
+                <span class="project-kind">Video recorder</span>
+              </a>
+            </li>
+            <li>
+              <a class="project-app" href="https://pdf.atlasreid.com/" data-sketch="pdf" data-description="Merge, split, compress, flatten or watermark PDFs and remove metadata. You can also make planner sheets and sketch paper. Files stay on your device.">
+                <span class="project-icon project-icon--pdf" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <path d="M9 8H7a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-2"/>
+                    <path d="M13 5h7l6 6v10a2 2 0 0 1-2 2H13a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM20 5v6h6m-11 4h7m-7 4h5"/>
+                  </svg>
+                </span>
+                <span class="project-name">PDF Toolkit</span>
+                <span class="project-kind">PDF tools</span>
+              </a>
+            </li>
+            <li>
+              <a class="project-app" href="https://eventdesk.atlasreid.com/" data-sketch="eventdesk" data-description="Run a live event with a separate audience display for agendas, countdowns, speaker introductions and announcements.">
+                <span class="project-icon project-icon--eventdesk" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <rect x="4.5" y="6.5" width="23" height="15" rx="2"/>
+                    <path d="M16 21.5v4m-5 0h10M10 11.5h12m-12 5h6"/>
+                    <circle cx="22" cy="16.5" r="1"/>
+                  </svg>
+                </span>
+                <span class="project-name">Event Desk</span>
+                <span class="project-kind">Live events</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <template id="project-sketch-collection">
+          <svg class="project-sketch project-sketch--collection" viewBox="0 0 320 280" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <g opacity=".22" stroke-width="1">
+              <path d="M23 235h275M37 229v12m246-12v12M43 27v8m-4-4h8m153 9h8m-4-4v8"/>
+              <path d="m27 205 190 13m-173-6 167 11m14-9 64-11" stroke-dasharray="2 5"/>
+            </g>
+            <path class="sketch-paper" d="m50 39 138 9c5 .3 8 3 8 8l3 87-157-9 1-87c0-5 2-8 7-8Z"/>
+            <path d="m50 44 138 9c2 .2 3 1 3 4l2 78-145-9 1-78c0-3 0-4 1-4Z" opacity=".55" stroke-width="1"/>
+            <path class="sketch-tint" d="m55 53 128 8 2 65-131-8Z"/>
+            <path class="sketch-paper" d="m56 54 23 1-1 64-24-1Z"/>
+            <g opacity=".52" stroke-width="1.1">
+              <path d="m61 67 12 1m-12 9 11 1m-11 9 8 1m-8 9 11 1m-11 9 9 1M85 61l92 6"/>
+              <circle cx="119" cy="47" r="1"/>
+              <path d="m85 114 92 6"/>
+            </g>
+            <path class="sketch-paper" d="m86 70 34 2 .8 33-35-2Z"/>
+            <g class="sketch-accent">
+              <circle cx="103" cy="87" r="10.5"/>
+              <circle cx="103" cy="87" r="2.2"/>
+              <path d="M102 80a7 7 0 0 0-6 6m8 8a7 7 0 0 0 6-6" opacity=".55" stroke-width="1"/>
+            </g>
+            <g stroke-width="1.1">
+              <path d="m130 75 44 3m-44 5 31 2m-31 7 44 3m-44 5 35 2" opacity=".7"/>
+              <path d="m131 107 43 3" opacity=".36"/>
+            </g>
+            <g class="sketch-reveal sketch-accent">
+              <path d="m105 118 4 2-4 2Z"/>
+              <path d="m90 120 6 .4m18 1.2 8 .5" opacity=".65" stroke-width="1"/>
+            </g>
+            <path class="sketch-tint" d="m42 134 157 9 24 48-199-13Z"/>
+            <path class="sketch-paper" d="m24 178 199 13-8 9-182-12Z"/>
+            <path d="m43 137 154 9M33 183l182 12" opacity=".55" stroke-width="1"/>
+            <path class="sketch-paper" d="m54 145 135 8 11 21-140-9Z"/>
+            <g opacity=".67" stroke-width=".9">
+              <path d="m56 151 135 8m-133-2 136 8M67 146l4 20m9-19 4 20m9-19 4 20m9-19 4 20m9-19 4 20m9-19 4 20m9-19 5 20m8-19 5 20m8-19 5 20"/>
+              <path d="m68 149 5 .3m8 .5 5 .3m8 .5 5 .3m8 .5 5 .3m8 .5 5 .3m8 .5 5 .3m8 .5 5 .3m8 .5 5 .3m8 .5 5 .3" opacity=".5"/>
+            </g>
+            <path class="sketch-paper" d="m94 171 43 3 6 11-45-3Z"/>
+            <path d="m105 192 36 2.5m15-5 8 .5" opacity=".55" stroke-width="1"/>
+            <path class="sketch-tint" d="m224 183 51-15 22 20-53 16Z"/>
+            <path class="sketch-paper" d="m244 204 53-16v9l-53 16-20-20v-10Z"/>
+            <path d="m224 186 20 20 53-16m-53 14v9" opacity=".5" stroke-width="1"/>
+            <path d="m252 204 33-10" stroke-width="2.5"/>
+            <path d="m252 204 33-10" opacity=".38" stroke-width=".65"/>
+            <g opacity=".36" stroke-width="1">
+              <path d="M207 170c8-8 17-10 25-11" stroke-dasharray="2 4"/>
+              <path d="m227 157 5 2-3 4"/>
+              <path d="m247 218 41-12"/>
+            </g>
+            <g class="sketch-slide" style="--sketch-x: -20px; --sketch-y: 14px">
+              <g transform="translate(258 162) rotate(-15)">
+                <path class="sketch-paper" d="M-30 0v3c0 8 60 8 60 0V0"/>
+                <ellipse class="sketch-paper" rx="30" ry="12.5"/>
+                <ellipse rx="24" ry="9.2" opacity=".32" stroke-width="1"/>
+                <ellipse class="sketch-tint" rx="7.8" ry="3.3"/>
+                <ellipse rx="3.2" ry="1.5"/>
+                <g class="sketch-accent" opacity=".72" stroke-width="1.1">
+                  <path d="M-22-4c4-3 10-4 15-4M8 8c6-.5 12-2 15-4"/>
+                </g>
+                <path d="m-16-7 2 1m-5 .2 2 1m33 11 2-1m-5-.2 2-1" opacity=".32" stroke-width=".8"/>
+              </g>
+            </g>
+          </svg>
+        </template>
+
+        <template id="project-sketch-shelf">
+          <svg class="project-sketch project-sketch--shelf" viewBox="0 0 320 280" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <g opacity=".2" stroke-width="1">
+              <path d="M24 30h272M28 24v12m264-12v12M24 247h272M34 40v201m252-201v201" stroke-dasharray="2 5"/>
+              <path d="M22 132h15m246 0h15M22 231h15m246 0h15"/>
+            </g>
+            <path class="sketch-tint" d="m28 123 249-1 17 10-250 2Z"/>
+            <path class="sketch-paper" d="m44 134 250-2v8l-250 2-16-10v-9Z"/>
+            <path d="m44 138 250-2M44 134v8" opacity=".55" stroke-width="1"/>
+            <path class="sketch-paper" d="m48 54 45-5 4 74-46 3Z"/>
+            <path d="m52 58 37-4 4 65-38 3Z" opacity=".4" stroke-width="1"/>
+            <g class="sketch-accent">
+              <path d="m64 78 9-9 10 8-9 10Z"/>
+              <path d="m60 96 25-2m-23 7 20-2" opacity=".55" stroke-width="1"/>
+            </g>
+            <path class="sketch-paper" d="m109 43 48 3 3 76-49 1Z"/>
+            <path class="sketch-tint" d="m114 49 37 2 2 55-38-1Z"/>
+            <path d="M117 96c9-15 18-3 33-22m-30 12c5-9 12-3 18-14m-21 40 34 1" opacity=".65" stroke-width="1.1"/>
+            <circle cx="139" cy="65" r="5" class="sketch-accent"/>
+            <path class="sketch-paper" d="m175 56 40-6 6 72-41 3Z"/>
+            <path d="m179 60 31-5 5 61-31 4Z" opacity=".35" stroke-width="1"/>
+            <path class="sketch-accent" d="m196 67-8 16 11-2-7 17 13-20-10 2Z"/>
+            <path d="m187 110 22-3" opacity=".5" stroke-width="1"/>
+            <path class="sketch-paper" d="m237 48 32 3 3 70-32 2Z"/>
+            <g opacity=".6" stroke-width="1.1">
+              <path d="m245 69 8-7 10 9m-17 8 17 1m-17 8 17 1m-16 8 13 1m-13 10 15 1"/>
+              <path d="m234 53 3 70 3 2"/>
+            </g>
+            <path class="sketch-tint" d="m29 222 249-2 16 11-249 3Z"/>
+            <path class="sketch-paper" d="m45 234 249-3v8l-249 3-16-11v-9Z"/>
+            <path d="m45 238 249-3M45 234v8" opacity=".55" stroke-width="1"/>
+            <path class="sketch-paper" d="m49 154 42 3 3 65-44 3Z"/>
+            <path class="sketch-tint" d="m55 162 31 2 2 41-32 1Z"/>
+            <path d="m59 199 7-17 6 10 7-18 6 25m-26 15 25 1" opacity=".68" stroke-width="1.1"/>
+            <path class="sketch-paper" d="m109 150 42-4 4 77-43 2Z"/>
+            <g opacity=".5" stroke-width="1">
+              <path d="m115 158 31-3m-31 7 31-3m-30 8 31-3m-29 40 28-2m-28 7 27-2"/>
+              <path d="m126 181 10-1m-9-5 1 13m-10-6 5-.5m16-1 5-.5"/>
+            </g>
+            <path class="sketch-paper" d="m243 155 28-2 2 67-30 2Z"/>
+            <path d="m249 166 15-1m-15 7 15-1m-14 34 13-1m-12 7 11-1" opacity=".52" stroke-width="1"/>
+            <g opacity=".28" stroke-width="1">
+              <path d="m169 159 47-7 8 70-49 6Z" stroke-dasharray="2 4"/>
+              <path d="m220 163 10 5m-7 1 5 2"/>
+            </g>
+            <g class="sketch-slide" style="--sketch-x: -20px; --sketch-y: 14px">
+              <g transform="rotate(7 205 185)">
+                <path class="sketch-paper" d="m178 138 57 4-1 88-58-5Z"/>
+                <path class="sketch-tint" d="m183 144 46 4-.8 52-46-3Z"/>
+                <path d="m179 139-4 85 1 1m4 2 53 5 4-4" opacity=".55" stroke-width="1"/>
+                <g class="sketch-accent">
+                  <path d="M193 180c0-15 20-17 22-1l1 13-25-2Z"/>
+                  <path class="sketch-paper" d="M199 176c-6-8-13-1-9 5l7 6m12-10c7-7 13 1 8 7l-7 4"/>
+                  <path d="m202 181 4 .5-2 3Z"/>
+                  <path d="m194 196 7 1m5 .5 7 1"/>
+                </g>
+                <g opacity=".52" stroke-width="1">
+                  <path d="m187 207 36 3m-34 4 31 3m-24-66 2 3m15-1 2-2"/>
+                  <path d="m222 219 5 .5m-5 3 5 .5"/>
+                </g>
+              </g>
+            </g>
+            <g class="sketch-reveal sketch-accent" opacity=".7" stroke-width="1.1">
+              <path d="m248 141 5-5m-3 11 7-1m-15-9 1-7"/>
+            </g>
+          </svg>
+        </template>
+        <template id="project-sketch-compare">
+          <svg class="project-sketch project-sketch--compare" viewBox="0 0 320 280" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect class="sketch-paper" x="23" y="31" width="274" height="212" rx="12"/>
+            <path d="M23 65h274"/>
+            <g>
+              <path d="M40 42h9l4 4v10H40zm9 0v4h4M46 39h9l4 4v9"/>
+              <path d="M70 50h72" opacity=".45"/>
+              <text x="280" y="54" text-anchor="end" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10" font-weight="600">SHA-256</text>
+            </g>
+            <g class="sketch-slide" style="--sketch-x: -12px; --sketch-y: 8px">
+              <rect class="sketch-tint" x="36" y="77" width="119" height="125" rx="6"/>
+              <path d="M36 110h119M49 89h9l4 4v10H49zm9 0v4h4"/>
+              <text x="71" y="99" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="11">File A</text>
+              <path d="M49 125h14m10 0h14m10 0h14m10 0h20M49 143h14m10 0h14m10 0h14m10 0h20M49 161h14m10 0h14m10 0h14m10 0h20M49 179h14m10 0h14m10 0h14m10 0h20" opacity=".52"/>
+              <g class="sketch-reveal">
+                <rect class="sketch-accent" x="92" y="153" width="23" height="16" rx="3"/>
+                <path d="M98 161h11"/>
+              </g>
+            </g>
+            <g class="sketch-slide" style="--sketch-x: 12px; --sketch-y: 8px">
+              <rect class="sketch-tint" x="165" y="77" width="119" height="125" rx="6"/>
+              <path d="M165 110h119M178 89h9l4 4v10h-13zm9 0v4h4"/>
+              <text x="200" y="99" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="11">File B</text>
+              <path d="M178 125h14m10 0h14m10 0h14m10 0h20M178 143h14m10 0h14m10 0h14m10 0h20M178 161h14m10 0h14m10 0h14m10 0h20M178 179h14m10 0h14m10 0h14m10 0h20" opacity=".52"/>
+              <g class="sketch-reveal">
+                <rect class="sketch-accent" x="221" y="153" width="23" height="16" rx="3"/>
+                <path d="M226 158h12m-12 5h6"/>
+              </g>
+            </g>
+            <g class="sketch-reveal">
+              <path d="m45 222 5-5 5 5-5 5zM50 220v2m0 2h.01"/>
+              <text x="62" y="226" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10">Different hashes</text>
+              <path d="M240 222h14m5 0h14" opacity=".48"/>
+            </g>
+          </svg>
+        </template>
+        <template id="project-sketch-muster">
+          <svg class="project-sketch project-sketch--muster" viewBox="0 0 320 280" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path class="sketch-tint" d="M33 48H27v171a15 15 0 0 0 15 15h220v-7M42 52h-6v175a16 16 0 0 0 16 16h224v-7"/>
+            <rect class="sketch-paper" x="43" y="29" width="249" height="204" rx="10"/>
+            <path d="M43 60h249M50 43h10m-10 5h10"/>
+            <text x="72" y="48" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10" font-weight="600">NATO alphabet</text>
+            <path d="M260 43h17m-11 5h11" opacity=".48"/>
+            <g class="sketch-slide" style="--sketch-x: -10px; --sketch-y: 9px">
+              <rect class="sketch-tint" x="57" y="73" width="221" height="65" rx="6"/>
+              <text x="78" y="120" fill="currentColor" stroke="none" font-family="Georgia, serif" font-size="39">N</text>
+              <path d="M134 103h62m-62 12h41" opacity=".45"/>
+              <path d="M245 82v47m-23-24h46m-23-17 12 17-12 17-12-17z" opacity=".35"/>
+            </g>
+            <g class="sketch-slide" style="--sketch-x: 10px; --sketch-y: 12px">
+              <rect x="57" y="151" width="152" height="29" rx="4"/>
+              <rect class="sketch-tint" x="218" y="151" width="60" height="29" rx="4"/>
+              <text x="68" y="169" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="11">November</text>
+              <path d="M123 159v12" opacity=".52"/>
+              <text x="248" y="169" text-anchor="middle" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10">Check</text>
+              <g class="sketch-reveal">
+                <rect class="sketch-accent" x="57" y="191" width="221" height="29" rx="4"/>
+                <path d="m69 206 3 3 5-6"/>
+                <text x="85" y="209" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="11">Correct</text>
+              </g>
+            </g>
+          </svg>
+        </template>
+        <template id="project-sketch-vlog">
+          <svg class="project-sketch project-sketch--vlog" viewBox="0 0 320 280" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect class="sketch-paper" x="22" y="31" width="276" height="211" rx="12"/>
+            <path d="M22 63h276"/>
+            <path d="M38 45h14v9H38zm14 3 6-3v9l-6-3"/>
+            <path d="M66 49h51m135 0h6m6 0h6m6 0h6" opacity=".5"/>
+            <g class="sketch-slide" style="--sketch-x: -13px; --sketch-y: 8px">
+              <rect class="sketch-tint" x="35" y="75" width="168" height="123" rx="5"/>
+              <path d="M48 102V87h15m112 0h15v15M48 172v14h15m112 0h15v-14"/>
+              <path d="M91 106h56v60H91zm28 21v18m-9-9h18" opacity=".34"/>
+              <path d="M59 174h3l2-4 3 7 3-6 3 3h7" opacity=".53"/>
+            </g>
+            <g class="sketch-slide" style="--sketch-x: 13px; --sketch-y: 11px">
+              <rect class="sketch-paper" x="214" y="75" width="71" height="123" rx="5"/>
+              <path d="M214 101h71"/>
+              <text x="224" y="92" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Outline</text>
+              <path d="M225 114h7m-7 20h7m-7 20h7m-7 20h7m6-60h33m-33 5h22m-22 15h33m-33 5h20m-20 15h33m-33 5h24m-24 15h33m-33 5h18" opacity=".59"/>
+            </g>
+            <g>
+              <path d="M35 208h250"/>
+              <circle class="sketch-tint" cx="160" cy="224" r="10"/>
+              <rect class="sketch-accent" x="157" y="221" width="6" height="6" rx="1"/>
+              <text x="283" y="228" text-anchor="end" fill="currentColor" stroke="none" font-family="ui-monospace, monospace" font-size="10">00:12</text>
+              <g class="sketch-reveal">
+                <circle class="sketch-accent" cx="43" cy="224" r="3.4"/>
+                <text x="53" y="228" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10" font-weight="600">REC</text>
+              </g>
+            </g>
+          </svg>
+        </template>
+
+        <!-- Original vector previews based on the local PDF Toolkit and Event Desk interfaces. -->
+        <template id="project-sketch-pdf">
+          <svg class="project-sketch project-sketch--pdf" viewBox="0 0 320 280" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect class="sketch-paper" x="22" y="31" width="276" height="212" rx="12"/>
+            <path d="M22 64h276M104 64v179"/>
+            <path d="M38 43h10l4 4v11H38zm10 0v4h4M43 39h10l4 4v10"/>
+            <text x="67" y="53" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="11" font-weight="600">PDF toolkit</text>
+            <g opacity=".6">
+              <rect x="274" y="47" width="10" height="9" rx="2"/>
+              <path d="M276 47v-3a3 3 0 0 1 6 0v3m-3 3v3"/>
+            </g>
+            <g>
+              <rect class="sketch-tint" x="31" y="78" width="64" height="28" rx="5"/>
+              <path d="M39 87h7v10h-7zm4-3h7v10"/>
+              <text x="57" y="96" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10">Merge</text>
+              <path d="M39 117h4v10h-4zm9-2h4v10h-4m-2-2v2m0-8v2"/>
+              <text x="60" y="124" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10">Split</text>
+              <path d="M35 143h55" opacity=".28"/>
+              <text x="35" y="158" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="9" opacity=".65">Templates</text>
+              <rect x="39" y="171" width="13" height="13" rx="2"/>
+              <path d="M42 169v4m7-4v4m-10 3h13m-9 4h2m3 0h1"/>
+              <text x="60" y="181" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="9.5">Planner</text>
+            </g>
+            <text x="118" y="86" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Merge PDFs</text>
+            <rect x="117" y="99" width="168" height="106" rx="7" stroke-dasharray="3 5" opacity=".48"/>
+            <g class="sketch-slide" style="--sketch-x: -11px; --sketch-y: 8px">
+              <g transform="rotate(-11 185 139)">
+                <path class="sketch-tint" d="M165 116h24l8 8v38h-32Z"/>
+                <path d="M189 116v8h8M172 133h17m-17 7h13m-13 7h9" opacity=".57"/>
+              </g>
+            </g>
+            <g class="sketch-slide" style="--sketch-x: 11px; --sketch-y: 7px">
+              <g transform="rotate(7 207 135)">
+                <path class="sketch-paper" d="M190 108h24l9 9v44h-33Z"/>
+                <path d="M214 108v9h9M197 127h17m-17 7h17m-17 7h12" opacity=".64"/>
+              </g>
+            </g>
+            <g class="sketch-reveal">
+              <rect class="sketch-accent" x="215" y="143" width="22" height="21" rx="5"/>
+              <path d="M226 158v-10m-4 4 4-4 4 4"/>
+              <rect class="sketch-tint" x="157" y="174" width="90" height="22" rx="5"/>
+              <path d="M166 181h5l2 2h7l-2 7h-13l-1-7h9"/>
+              <text x="185" y="188" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="9.5">Choose PDFs</text>
+            </g>
+            <path d="M104 214h194" opacity=".35"/>
+            <rect class="sketch-tint" x="194" y="220" width="91" height="17" rx="4"/>
+            <text x="204" y="232" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="9.5">Merge PDFs</text>
+            <path d="M268 228h8m-3-3 3 3-3 3"/>
+          </svg>
+        </template>
+
+        <template id="project-sketch-eventdesk">
+          <svg class="project-sketch project-sketch--eventdesk" viewBox="0 0 320 280" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect class="sketch-paper" x="22" y="31" width="276" height="212" rx="12"/>
+            <path d="M22 64h276"/>
+            <circle cx="42" cy="48" r="7"/>
+            <path d="M42 44v4l3 2"/>
+            <text x="59" y="52" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Event desk</text>
+            <path d="M274 42h10v10m0-10-11 11m-4-9h-3v12h12v-3" opacity=".65"/>
+            <text x="35" y="81" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600">Audience preview</text>
+            <text x="216" y="81" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600">Scenes</text>
+            <g class="sketch-slide" style="--sketch-x: -12px; --sketch-y: 8px">
+              <rect class="sketch-tint" x="35" y="92" width="166" height="94" rx="6"/>
+              <path d="M46 103h144" opacity=".2"/>
+              <text x="118" y="150" text-anchor="middle" fill="currentColor" stroke="none" font-family="ui-monospace, monospace" font-size="35" font-weight="500" letter-spacing="-1.2">05:00</text>
+              <path d="M96 174h44" opacity=".28"/>
+            </g>
+            <g class="sketch-slide" style="--sketch-x: 11px; --sketch-y: 8px">
+              <rect class="sketch-tint" x="214" y="92" width="71" height="116" rx="6"/>
+              <rect class="sketch-accent" x="219" y="97" width="61" height="32" rx="4"/>
+              <circle cx="231" cy="108" r="4.5"/>
+              <path d="M231 105v3l2 1"/>
+              <text x="249" y="122" text-anchor="middle" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="9">Countdown</text>
+              <g class="sketch-reveal">
+                <path d="m266 107 3 3 5-6"/>
+              </g>
+              <rect class="sketch-paper" x="219" y="135" width="61" height="30" rx="4"/>
+              <rect x="226" y="144" width="9" height="12" rx="1.5"/>
+              <path d="M229 142v3m3-3v3m-3 4h3m-3 3h3"/>
+              <text x="242" y="154" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="9.5">Agenda</text>
+              <rect class="sketch-paper" x="219" y="171" width="61" height="30" rx="4"/>
+              <path d="M225 183h9v5a4 4 0 0 1-8 0v-5m8 1h2a2 2 0 0 1 0 4h-2m-9 5h12m-9-15v2m3-3v3"/>
+              <text x="242" y="190" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="9.5">Back in…</text>
+            </g>
+            <g class="sketch-reveal">
+              <rect class="sketch-tint" x="35" y="201" width="166" height="27" rx="5"/>
+              <path d="M47 210h10v8H47zm10 2 3-3v9l-3-2m-7 5h4m-2-3v3"/>
+              <text x="69" y="218" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10">Open audience display</text>
+            </g>
+          </svg>
+        </template>
+
+        <section class="design-practice" id="design" aria-labelledby="practice-title">
+          <div class="intro practice-intro">
+            <h2 id="practice-title">Design<br>practice<span>.</span></h2>
+            <div class="intro-copy">
+              <p class="lead">I work out what an idea can do by making it something people can try.</p>
+              <p>That might be a physical prototype, an interface or a research tool. I’m interested in how the idea holds up in the conditions people actually use it in.</p>
+              <nav class="practice-jump" aria-label="In Design Practice">
+                <a href="#approach">Approach</a>
+                <a href="#ai">Design and AI</a>
+                <a href="#independent-work">Independent work</a>
+              </nav>
+            </div>
           </div>
+
+          <section class="section-grid practice-section" id="approach" aria-labelledby="approach-title">
+            <div class="section-heading">
+              <h3 id="approach-title">How I design</h3>
+            </div>
+            <div class="section-content practice-copy">
+              <p>I start with what someone is trying to do and where it gets difficult. That means paying attention to how they already work, what they make do with and what changes when they’re short on time or attention.</p>
+              <p>I want to make things I’d enjoy using myself. I’m drawn to the way Bauhaus connects form and function. The shape of a handle can guide your grip and be pleasing in its own right. I bring that same attention to digital interfaces, down to where a control sits and how it responds. Often it’s a small detail that makes something satisfying to use and worth remembering.</p>
+              <p>A rough prototype is a good way to find out which assumptions hold up. I try to make just enough to answer a question, put it in someone’s hands and use what happens to decide what to build next.</p>
+            </div>
+          </section>
+
+          <section class="section-grid practice-section" id="ai" aria-labelledby="ai-title">
+            <div class="section-heading">
+              <h3 id="ai-title">Design and AI</h3>
+            </div>
+            <div class="section-content practice-copy">
+              <p>With large language models and AI agents, it’s much quicker to make a working prototype and try a few alternatives. That changes how I work. When it’s easy to add something, I spend more time asking whether it makes the product better to use.</p>
+              <p>I’m interested in why people build their own tools with AI. They can make something that fits the way they actually work. I can imagine AI-native products giving people that same freedom. The software could do its work in the background, while a simple starting interface adapts to each person’s needs. The layout, colours and workflow could all change, with the person using it deciding what to keep.</p>
+              <dl class="practice-points">
+                <div>
+                  <dt>Start with a real task</dt>
+                  <dd>Find where someone gets stuck and test whether AI helps them finish what they set out to do.</dd>
+                </div>
+                <div>
+                  <dt>Build in review and correction</dt>
+                  <dd>Make changes visible and give people a way to edit, reject or undo them.</dd>
+                </div>
+                <div>
+                  <dt>Test the awkward cases</dt>
+                  <dd>Try incomplete information and plausible mistakes. See whether people recognise when the tool needs their judgement.</dd>
+                </div>
+              </dl>
+            </div>
+          </section>
+
+          <section class="section-grid practice-section" id="independent-work" aria-labelledby="independent-work-title">
+            <div class="section-heading">
+              <h3 id="independent-work-title">Independent work</h3>
+            </div>
+            <div class="section-content practice-copy">
+              <p>A lot of my independent work starts with something I use every day. If a device or an app keeps getting in my way, I turn that friction into a design brief and make a version I’d rather use.</p>
+              <p>I have limited availability for non-commercial projects alongside my main commitments. I’m especially interested in helping UK charities, community groups and other non-profits with a website, a piece of hardware or a service that could work better for the people who use it.</p>
+              <p>If you have a project in mind, tell me what your organisation is trying to do, who the project would help and where design could make a difference. We can discuss scope, fees and how to credit my contribution case by case.</p>
+              <a class="practice-contact" href="https://www.linkedin.com/in/kaiar/">Talk to me on LinkedIn</a>
+            </div>
+          </section>
         </section>
       </main>
 
       <footer class="site-footer">
-        <p>Kai Atlas Reid</p>
+        <p class="footer-copyright">&copy; <span id="copyright-years">2025–2026</span> Kai Atlas Reid</p>
         <nav aria-label="Find me elsewhere">
           <a class="icon-link" href="https://www.linkedin.com/in/kaiar/" aria-label="LinkedIn profile" title="LinkedIn">
             <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="1.8"/><path d="M3.5 9h3v11h-3zM9 9h3v1.5c.8-1.2 2-1.8 3.5-1.8 3.1 0 4.5 1.8 4.5 5.4V20h-3v-5.5c0-2-.6-3-2-3s-3 1-3 3V20H9z"/></svg>
           </a>
         </nav>
+        <details class="glass-settings" hidden>
+          <summary class="icon-link glass-settings-trigger" aria-label="Glass settings" title="Glass settings">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M4 6h4m4 0h8M4 12h10m4 0h2M4 18h3m4 0h9"/><circle cx="10" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="9" cy="18" r="2"/>
+            </svg>
+          </summary>
+          <div class="glass-settings-panel">
+            <div class="glass-transparency-setting">
+              <div class="glass-settings-label">
+                <label for="work-glass-transparency">Glass transparency</label>
+                <output for="work-glass-transparency" aria-hidden="true">70%</output>
+              </div>
+              <input type="range" id="work-glass-transparency" min="0" max="100" value="70" aria-valuetext="70% transparent">
+            </div>
+            <div class="artwork-transparency-setting">
+              <div class="glass-settings-label">
+                <label for="work-artwork-transparency">Artwork transparency</label>
+                <output for="work-artwork-transparency" aria-hidden="true">94%</output>
+              </div>
+              <input type="range" id="work-artwork-transparency" min="0" max="100" value="94" aria-valuetext="94% transparent">
+            </div>
+            <div>
+              <div class="glass-settings-label">
+                <label for="work-animation-time">Animation time</label>
+                <output for="work-animation-time" aria-hidden="true">200 ms</output>
+              </div>
+              <input type="range" id="work-animation-time" min="0" max="600" step="10" value="200" aria-valuetext="200 milliseconds">
+            </div>
+          </div>
+        </details>
         <a class="icon-link back-to-top" href="#top" aria-label="Back to top" title="Back to top">
           <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4m-6 6 6-6 6 6"/></svg>
         </a>

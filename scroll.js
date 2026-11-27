@@ -1,4 +1,11 @@
 (() => {
+  const copyrightYears = document.getElementById('copyright-years');
+  if (copyrightYears) {
+    const firstYear = 2025;
+    const currentYear = new Date().getFullYear();
+    copyrightYears.textContent = currentYear > firstYear ? `${firstYear}–${currentYear}` : String(firstYear);
+  }
+
   if (!window.requestAnimationFrame || !window.matchMedia) return;
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -42,9 +49,10 @@
     const keyboard = event.detail === 0;
     const start = window.scrollY;
     const left = window.scrollX;
-    const offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    const scrollPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    const scrollMargin = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
     const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-    const end = Math.max(0, Math.min(max, target.getBoundingClientRect().top + start - offset));
+    const end = Math.max(0, Math.min(max, target.getBoundingClientRect().top + start - scrollPadding - scrollMargin));
     const distance = Math.abs(end - start);
     const direction = Math.sign(end - start);
     const room = direction > 0 ? max - end : end;
