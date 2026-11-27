@@ -69,7 +69,7 @@
     document.documentElement.style.setProperty('--experience-fade-time', `${fadeTime}ms`);
     document.documentElement.style.setProperty('--work-vector-time', `${Math.min(fadeTime * 4, 1400)}ms`);
     if (fadeTime === 0) {
-      for (const animation of frame.getAnimations?.() ?? []) animation.finish();
+      for (const animation of frame.getAnimations?.({ subtree: true }) ?? []) animation.finish();
     }
   }
   animationSlider.addEventListener('input', updateAnimationTime);
@@ -123,12 +123,37 @@
   function showProject(project) {
     const next = frame.cloneNode(true);
     setArtwork(next.querySelector('.work-art'), project);
+    const nextCaption = next.querySelector('.work-art-caption');
+    nextCaption.style.removeProperty('opacity');
 
-    if (displayed && fadeTime > 0 && typeof next.animate === 'function' && Number(getComputedStyle(preview).opacity) > 0) {
-      // Keep the visible blend underneath if someone moves to another row mid-fade.
+    if (displayed && fadeTime > 0 && typeof next.animate === 'function' && typeof next.getAnimations === 'function'
+      && Number(getComputedStyle(preview).opacity) > 0) {
+      // Keep the visible artwork underneath if someone moves to another row mid-fade.
       const outgoing = [...preview.children];
+      const duration = Math.round(fadeTime * 1.6);
+      const captionFadeOut = Math.round(duration * 0.35);
+      const captionDelay = Math.round(duration * 0.60);
+      const outgoingCaptions = outgoing.map((previous) => {
+        const caption = previous.querySelector('.work-art-caption');
+        return { caption, opacity: Number(getComputedStyle(caption).opacity) };
+      });
+
+      // Retire interrupted titles from their current opacity and leave a gap before the next one.
+      for (const { caption, opacity } of outgoingCaptions) {
+        for (const animation of caption.getAnimations()) animation.cancel();
+        caption.style.opacity = '0';
+        if (opacity > 0) {
+          caption.animate([{ opacity }, { opacity: 0 }], {
+            duration: captionFadeOut, easing: 'ease-out', fill: 'backwards',
+          });
+        }
+      }
+
       preview.append(next);
-      const fade = next.animate([{ opacity: 0 }, { opacity: 1 }], { duration: fadeTime, easing: 'ease-in-out' });
+      const fade = next.animate([{ opacity: 0 }, { opacity: 1 }], { duration, easing: 'ease-in-out' });
+      nextCaption.animate([{ opacity: 0 }, { opacity: 1 }], {
+        delay: captionDelay, duration: duration - captionDelay, easing: 'ease-in-out', fill: 'backwards',
+      });
       fade.onfinish = () => {
         for (const previous of outgoing) previous.remove();
       };

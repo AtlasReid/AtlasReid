@@ -54,10 +54,6 @@
     const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
     const end = Math.max(0, Math.min(max, target.getBoundingClientRect().top + start - scrollPadding - scrollMargin));
     const distance = Math.abs(end - start);
-    const direction = Math.sign(end - start);
-    const room = direction > 0 ? max - end : end;
-    const overshoot = direction * Math.min(8, distance * 0.05, room);
-    const split = overshoot ? 0.82 : 1;
     const duration = Math.min(580, 380 + Math.sqrt(distance) * 5);
 
     if (location.hash !== hash) {
@@ -82,17 +78,13 @@
 
     const began = performance.now();
     function step(now) {
-      if (reducedMotion.matches) {
+      const t = Math.max(0, (now - began) / duration);
+      if (reducedMotion.matches || t >= 1) {
         finish();
         return;
       }
-      const t = Math.min(1, Math.max(0, (now - began) / duration));
-      const position = t <= split
-        ? start + (end + overshoot - start) * smootherstep(t / split)
-        : end + overshoot * (1 - smootherstep((t - split) / (1 - split)));
-      window.scrollTo(left, position);
-      if (t < 1) frame = requestAnimationFrame(step);
-      else finish();
+      window.scrollTo(left, start + (end - start) * smootherstep(t));
+      frame = requestAnimationFrame(step);
     }
     frame = requestAnimationFrame(step);
   });
