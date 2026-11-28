@@ -33,6 +33,7 @@
       title,
       art: details.dataset.art,
       description: details.querySelector('.work-content p').textContent,
+      href: details.querySelector('.work-content .work-project-link')?.href,
     };
   });
   let frame = preview.firstElementChild;
@@ -101,20 +102,23 @@
     setEtchedText(dialogTitle, title);
     setEtchedText(dialogDescription, description);
 
-    const personal = Boolean(href);
-    dialogArtwork.classList.toggle('work-art--project', personal);
-    dialogProjectSketch.hidden = !personal;
-    dialogProjectLink.hidden = !personal;
-    dialogWorkStatus.hidden = personal;
-    if (personal) {
+    dialogArtwork.classList.toggle('work-art--project', Boolean(sketch));
+    dialogProjectSketch.hidden = !sketch;
+    if (sketch) {
       delete dialogArtwork.dataset.art;
       dialogProjectSketch.replaceChildren(sketch.content.cloneNode(true));
       dialogArtwork.querySelector('.work-art-caption').textContent = title;
-      dialogProjectLink.href = href;
-      dialogProjectLink.textContent = `Open ${title}`;
     } else {
       setArtwork(dialogArtwork, { art, title });
       dialogProjectSketch.replaceChildren();
+    }
+
+    dialogProjectLink.hidden = !href;
+    dialogWorkStatus.hidden = Boolean(href);
+    if (href) {
+      dialogProjectLink.href = href;
+      dialogProjectLink.textContent = `Open ${title}`;
+    } else {
       dialogProjectLink.removeAttribute('href');
     }
     dialog.showModal();
