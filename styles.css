@@ -507,40 +507,8 @@ main { padding-top: 80px; }
 }
 .work-art[data-art="voice"]::before { top: 26%; left: 19%; }
 .work-art[data-art="voice"]::after { top: 47%; right: 18%; border-radius: 26px 26px 5px; background-color: #dfe9ef; }
-.work-art[data-art="ai"] { --art-ink: #575075; --art-paper: #e6dfed; }
-.work-art[data-art="ai"]::before {
-  inset: 23% 30%;
-  border: 1.5px solid;
-  border-radius: 14px;
-  transform: rotate(45deg);
-  background: rgb(255 255 255 / 45%);
-}
-.work-art[data-art="ai"]::after {
-  inset: 24% 20%;
-  background:
-    radial-gradient(circle at 26% 50%, currentColor 0 4px, transparent 5px),
-    radial-gradient(circle at 50% 50%, currentColor 0 4px, transparent 5px),
-    radial-gradient(circle at 74% 50%, currentColor 0 4px, transparent 5px);
-}
 .work-art[data-art="button"] {
   background: #fff url("./assets/experience/behaviour-button.jpg") center / cover no-repeat;
-}
-.work-art[data-art="slicer"] { --art-ink: #356574; --art-paper: #d9e8e8; }
-.work-art[data-art="slicer"]::before {
-  inset: 24% 18% 21%;
-  border-radius: 55% 45% 20% 24%;
-  background: repeating-radial-gradient(ellipse at 49% 93%, transparent 0 6px, currentColor 7px 8px, transparent 9px 12px);
-  transform: skewX(-12deg) rotate(-10deg);
-}
-.work-art[data-art="infill"] { --art-ink: #6d5448; --art-paper: #ecded6; }
-.work-art[data-art="infill"]::before {
-  inset: 25% 22%;
-  border: 1.5px solid;
-  border-radius: 6px;
-  background:
-    repeating-linear-gradient(60deg, transparent 0 9px, currentColor 9px 10px, transparent 10px 14px),
-    repeating-linear-gradient(-60deg, transparent 0 9px, currentColor 9px 10px, transparent 10px 14px);
-  transform: rotate(-12deg) skewX(-7deg);
 }
 .work-vector-library { position: absolute; overflow: hidden; }
 .work-art.work-art--vector {
